@@ -1,0 +1,1 @@
+This is an AI chatbot that works by classifying user input into a specific intent and respond appropriately. It can solve math problems, it can answer general questions, you can ask it about itself, or greet it. 
